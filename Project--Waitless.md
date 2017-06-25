@@ -8,10 +8,13 @@ After using Waitless, all these problems solved! No need for waiting outside in 
 
 In order to develop an app like this, we need to understand how does a restaurant calculate the time. Also, the other problem is that how can we make everything live. Making the points card electronic is the easy part, as long as the restaurant has some kind of points card. A good way to develop the calculating the time is that every restaurant has its own average of dinning time for every numbers of party. As long as we have the average, it will be easy to calculate time. The app is a live based app which means it will sync the changes at backend every few seconds.
 
-API: Yelp API
+Search API: opentable
+Map API: Google Map API
 
 domain objects： Restaurant rate, Waiting time, Restaurant location
 
 human users: A young professional who likes to try all kinds of food but doesn't have much time for waiting in the line. Restaurant receptions who take notes for all the customers in line but some of them won't come back after noticing them when it's their turn. A college student who doesn't have time to stay in line for a long time but would love to try different food.
 
 The receptionist is the person who takes care of customers' turn in line. The Waitless can make the receptionist's job easier and more organized.
+
+The website sketch - http://hci-chimo.weebly.com/uploads/9/8/2/3/98232054/waitless_1_orig.jpg
