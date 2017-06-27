@@ -1,0 +1,1 @@
+The OpenTable Search API can search for the restaurants by food type, location or restaurant name. Also, I used Google Map API for the restaurant location. You can use these without login so that the users can have a clear idea of the type of website and decide whether they want to register or not. 
